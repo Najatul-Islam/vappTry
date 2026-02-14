@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.main {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle, #ff758c, #ff7eb3);
+  overflow: hidden;
+  padding: 20px;
+}
+
+/* Glass Card */
+.card {
+  width: 420px;
+  max-width: 95%;
+  padding: 35px;
+  text-align: center;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.25);
+  color: white;
+  animation: pop 1s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.subtitle {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+/* Input */
+.input {
+  margin-top: 20px;
+  padding: 12px;
+  width: 85%;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* Buttons */
+.btn-area {
+  margin-top: 30px;
+  position: relative;
+  height: 140px;
+}
+
+button {
+  border: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.yes {
+  background: crimson;
+  color: white;
+}
+
+.yes:hover {
+  transform: scale(1.08);
+}
+
+.no {
+  background: white;
+  color: crimson;
+}
+
+/* Extra Buttons */
+.extra {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.music {
+  background: #ff4d6d;
+  color: white;
+}
+
+.share {
+  background: white;
+  color: crimson;
+}
+
+/* Success */
+.success h2 {
+  margin-top: 15px;
+}
+
+/* Floating Hearts */
+.hearts span {
+  position: absolute;
+  font-size: 28px;
+  animation: float 6s infinite ease-in-out;
+}
+
+.hearts span:nth-child(1) {
+  left: 10%;
+  animation-delay: 0s;
+}
+.hearts span:nth-child(2) {
+  left: 30%;
+  animation-delay: 2s;
+}
+.hearts span:nth-child(3) {
+  left: 50%;
+  animation-delay: 4s;
+}
+.hearts span:nth-child(4) {
+  left: 70%;
+  animation-delay: 1s;
+}
+.hearts span:nth-child(5) {
+  left: 90%;
+  animation-delay: 3s;
+}
+
+@keyframes float {
+  0% {
+    top: 100%;
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    top: -10%;
+    opacity: 0;
+  }
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 500px) {
+  h1 {
+    font-size: 32px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 12px 20px;
+  }
+}
+
